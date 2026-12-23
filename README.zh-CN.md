@@ -18,6 +18,7 @@
 
 | 项目 | 可以用它做什么 |
 | --- | --- |
+| 🚀 [ai-inference](https://github.com/Jasper-T/ai-inference) | 用同一套 Python SDK 在 ONNX Runtime 或静态昇腾 OM 后端运行 YOLO、RT-DETR 等模型，自动处理分批、补齐和结果合并。 |
 | 📦 [dsetkit](https://github.com/Jasper-T/dsetkit) | 在 YOLO、Pascal VOC 和 LabelMe 之间转换标注格式，找出缺少对应图片的标注文件，用 Python 计算目标检测指标。 |
 | 🖼️ [Vision Workbench](https://github.com/Jasper-T/vision-workbench) | 在网页或桌面端查看标注框、合并多个数据集，复现训练集、验证集和测试集的划分。 |
 | 🧪 [web-post](https://github.com/Jasper-T/post_web) | 把图片发给推理 API，查看原始响应，对照真实标注检查预测结果。 |
