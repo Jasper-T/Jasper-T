@@ -1,5 +1,7 @@
 # Hey, I'm Jasper! 👋
 
+**English** · [简体中文](https://github.com/Jasper-T/Jasper-T/blob/main/README.zh-CN.md)
+
 I'm a machine learning engineer working on **computer vision and LLM inference**. I like figuring out where the milliseconds go, whether I'm running a model on a GPU server or an edge device. 🔍
 
 I also build tools for the questions that come up along the way, like “Why is this bounding box halfway off the image?” 😅
@@ -19,5 +21,6 @@ I built [dsetkit](https://github.com/Jasper-T/dsetkit) to give my Python scripts
 | 📦 [dsetkit](https://github.com/Jasper-T/dsetkit) | Convert between YOLO, Pascal VOC, and LabelMe, find labels with missing images, and compute detection metrics in Python. |
 | 🖼️ [Vision Workbench](https://github.com/Jasper-T/vision-workbench) | Inspect bounding boxes, combine datasets, and recreate the same train, validation, and test splits on the web or desktop. |
 | 🧪 [web-post](https://github.com/Jasper-T/post_web) | Send images to an inference API, inspect the raw responses, and compare predictions with ground truth. |
+| 🤖 [ai-skills](https://github.com/Jasper-T/ai-skills) | Give your coding agent reusable skills and workflows to compare algorithm implementations, plan changes, and draft commit messages from staged changes. |
 
 Found a tricky annotation or an unexpected prediction? Feel free to open an issue in the relevant repo. I'd love to take a look! 🙌
