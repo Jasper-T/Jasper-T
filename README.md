@@ -18,6 +18,7 @@ I built [dsetkit](https://github.com/Jasper-T/dsetkit) to give my Python scripts
 
 | Project | What you can do with it |
 | --- | --- |
+| 🚀 [ai-inference](https://github.com/Jasper-T/ai-inference) | Run YOLO and RT-DETR on ONNX Runtime or Ascend (static OM) with one Python SDK that handles batching, padding, and merging results. |
 | 📦 [dsetkit](https://github.com/Jasper-T/dsetkit) | Convert between YOLO, Pascal VOC, and LabelMe, find labels with missing images, and compute detection metrics in Python. |
 | 🖼️ [Vision Workbench](https://github.com/Jasper-T/vision-workbench) | Inspect bounding boxes, combine datasets, and recreate the same train, validation, and test splits on the web or desktop. |
 | 🧪 [web-post](https://github.com/Jasper-T/post_web) | Send images to an inference API, inspect the raw responses, and compare predictions with ground truth. |
